@@ -1,0 +1,111 @@
+2026-05-10 22:04:12 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:04:13 [[32minfo[39m]: Default admin created: admin@bidwise.com
+2026-05-10 22:04:13 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:04:13 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:04:13 [[32minfo[39m]: Environment: development
+2026-05-10 22:04:13 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:06:55 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:06:56 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:06:56 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:06:56 [[32minfo[39m]: Environment: development
+2026-05-10 22:06:56 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:19:48 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:19:49 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:19:49 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:19:49 [[32minfo[39m]: Environment: development
+2026-05-10 22:19:49 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:20:07 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-01.1gh7mst.mongodb.net
+2026-05-10 22:20:09 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:20:09 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:20:09 [[32minfo[39m]: Environment: development
+2026-05-10 22:20:09 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:20:40 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:20:42 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:20:42 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:20:42 [[32minfo[39m]: Environment: development
+2026-05-10 22:20:42 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:20:54 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-02.1gh7mst.mongodb.net
+2026-05-10 22:21:04 [[31merror[39m]: Failed to seed demo data: E11000 duplicate key error collection: bidwise.auctions index: slug_1 dup key: { slug: null }
+2026-05-10 22:21:04 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:21:04 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:21:04 [[32minfo[39m]: Environment: development
+2026-05-10 22:21:04 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:24:19 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:24:21 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:24:21 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:24:21 [[32minfo[39m]: Environment: development
+2026-05-10 22:24:21 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:24:48 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-01.1gh7mst.mongodb.net
+2026-05-10 22:24:49 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:24:49 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:24:49 [[32minfo[39m]: Environment: development
+2026-05-10 22:24:49 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:25:32 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:25:33 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:27:52 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:27:55 [[32minfo[39m]: Seeded 8 demo auctions
+2026-05-10 22:27:55 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:27:55 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:27:55 [[32minfo[39m]: Environment: development
+2026-05-10 22:27:55 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:57:48 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:57:50 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:57:50 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:57:50 [[32minfo[39m]: Environment: development
+2026-05-10 22:57:50 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:58:02 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-01.1gh7mst.mongodb.net
+2026-05-10 22:58:03 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:58:03 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:58:03 [[32minfo[39m]: Environment: development
+2026-05-10 22:58:03 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:58:08 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-02.1gh7mst.mongodb.net
+2026-05-10 22:58:09 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:58:09 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:58:09 [[32minfo[39m]: Environment: development
+2026-05-10 22:58:09 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:58:13 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:58:15 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:58:15 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 22:58:15 [[32minfo[39m]: Environment: development
+2026-05-10 22:58:15 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 22:59:28 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 22:59:30 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 22:59:54 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-01.1gh7mst.mongodb.net
+2026-05-10 22:59:56 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:06:26 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 23:06:28 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:06:54 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-02.1gh7mst.mongodb.net
+2026-05-10 23:06:56 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:07:22 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 23:07:24 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:08:16 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-01.1gh7mst.mongodb.net
+2026-05-10 23:08:18 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:12:25 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 23:12:25 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 23:12:26 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:12:26 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:12:26 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 23:12:26 [[32minfo[39m]: Environment: development
+2026-05-10 23:12:26 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 23:12:32 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-01.1gh7mst.mongodb.net
+2026-05-10 23:12:32 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-01.1gh7mst.mongodb.net
+2026-05-10 23:12:33 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:12:33 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 23:12:33 [[32minfo[39m]: Environment: development
+2026-05-10 23:12:33 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 23:12:33 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:13:11 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 23:13:13 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:13:13 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 23:13:13 [[32minfo[39m]: Environment: development
+2026-05-10 23:13:13 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 23:18:29 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 23:18:31 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:18:31 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 23:18:31 [[32minfo[39m]: Environment: development
+2026-05-10 23:18:31 [[32minfo[39m]: Client URL: http://localhost:3001
+2026-05-10 23:22:50 [[32minfo[39m]: MongoDB connected: ac-box33bo-shard-00-00.1gh7mst.mongodb.net
+2026-05-10 23:22:51 [[32minfo[39m]: Auction cron job started (runs every minute)
+2026-05-10 23:22:51 [[32minfo[39m]: BidWise API running on http://localhost:3000
+2026-05-10 23:22:51 [[32minfo[39m]: Environment: development
+2026-05-10 23:22:51 [[32minfo[39m]: Client URL: http://localhost:3001

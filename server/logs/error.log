@@ -1,0 +1,1 @@
+2026-05-10 22:21:04 [[31merror[39m]: Failed to seed demo data: E11000 duplicate key error collection: bidwise.auctions index: slug_1 dup key: { slug: null }
